@@ -15,6 +15,13 @@
       "when": 1796646137466,
       "tag": "0001_unipass_access_and_workflows",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796714188806,
+      "tag": "0002_require_approved_organizers_for_attendee_data",
+      "breakpoints": true
     }
   ]
 }
